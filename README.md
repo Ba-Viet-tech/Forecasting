@@ -1,7 +1,5 @@
 ## SARIMA Forecasting — U.S. Natural Gas Consumption
 
-### English
-
 #### Project overview
 This project analyzes monthly U.S. natural gas consumption and uses a seasonal time-series model to forecast future consumption.
 
@@ -26,13 +24,11 @@ The selected model was **SARIMA(0, 1, 1)(0, 1, 1)[12]**, based on the informatio
 
 ## Dự báo SARIMA — Tiêu thụ khí tự nhiên tại Hoa Kỳ
 
-### Tiếng Việt
-
 #### Tổng quan
 Bài thực hành phân tích chuỗi thời gian sản lượng tiêu thụ khí tự nhiên hằng tháng tại Hoa Kỳ và sử dụng mô hình chuỗi thời gian có yếu tố mùa vụ để dự báo.
 
 #### Phần tôi phụ trách
-Tôi phụ trách **Bài thực hành 3**, gồm khám phá chuỗi thời gian, biến đổi dữ liệu, lựa chọn mô hình SARIMA, chẩn đoán phần dư và dự báo kèm khoảng tin cậy 95%.
+Tôi phụ trách **thuc_hanh_3**, gồm khám phá chuỗi thời gian, biến đổi dữ liệu, lựa chọn mô hình SARIMA, chẩn đoán phần dư và dự báo kèm khoảng tin cậy 95%.
 
 #### Dữ liệu và phương pháp
 - Bộ dữ liệu: Sản lượng tiêu thụ khí tự nhiên tại Hoa Kỳ
